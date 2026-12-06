@@ -1,0 +1,11 @@
+venv/
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+dist/
+build/
+modelo/
+*.spec
+__pycache__/
+teste.py
