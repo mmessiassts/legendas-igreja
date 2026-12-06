@@ -4,7 +4,7 @@
 
 Programa para Windows que transcreve a fala do microfone em tempo real e mostra o texto em tela cheia, para projeção na parede. Feito para que pessoas com deficiência auditiva possam acompanhar os cultos.
 
-
+![Tela do programa em funcionamento](imagens/tela.png)
 
 Funciona 100% offline, usando o Vosk com o modelo de português do Brasil.
 
